@@ -4,8 +4,8 @@ Here are some thoughts on development.
 
 - `webhookApp` should have the following type.
 ```hs
-webhookApp :: ([Event] -> IO LineResult) -- How to handle LINE message events
-           -> (LineFailure -> Application) -- How to handle failures (including LINE auth fail)
+webhookApp :: ([Event] -> IO WebhookResult) -- How to handle LINE message events
+           -> (WebhookFailure -> Application) -- How to handle failures (including LINE auth fail)
            -> Application -- Wai application as a result
 ```
 
