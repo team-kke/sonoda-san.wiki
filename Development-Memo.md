@@ -1,6 +1,11 @@
 Here are some thoughts on development.
 
-## Implementation Details
+## Tools
+
+- Please use webhook tester to basically test webhooks.
+  - https://github.com/team-kke/sonoda-san/tree/master/tools/webhook-tester
+
+## Implementation details
 
 - `webhookApp` should have the following type.
 ```hs
@@ -11,6 +16,16 @@ webhookApp :: ([Event] -> IO WebhookResult) -- How to handle LINE message events
 
 - For the `LineResult` and `LineFailure`, we can refer to [how http-reverse-proxy works](https://www.stackage.org/haddock/nightly-2016-10-31/http-reverse-proxy-0.4.3.2/Network-HTTP-ReverseProxy.html#v:rawProxyTo).
 
-## Processes
+## Development goal
+
+- The first milestone is to implement something like [LINE Notify](https://notify-bot.line.me).
+  - Register a user/group/chat and issue an access token
+    - Provide the token wish reply message
+  - Post a message for the access token
+    - Support all the message types
+- The second milestone is adding missing features from the LINE message API.
+- Further milestones are to be decided.
+
+## Further plans
 
 - After making sonoda-san actually work, will make LINE part into a separate library and release into Hackage.
