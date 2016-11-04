@@ -7,7 +7,7 @@ Here are some thoughts on development.
 
 ## Implementation details
 
-- [ ] `webhookApp` should have the following type.
+- [x] `webhookApp` should have the following type.
 
   ```hs
   webhookApp :: ([Event] -> IO WebhookResult) -- How to handle LINE message events
@@ -15,8 +15,8 @@ Here are some thoughts on development.
              -> Application -- Wai application as a result
   ```
 
-- [ ] For the `WebhookResult` and `WebhookFailure`, we can refer to [how http-reverse-proxy works](https://www.stackage.org/haddock/nightly-2016-10-31/http-reverse-proxy-0.4.3.2/Network-HTTP-ReverseProxy.html#v:rawProxyTo).
-- [ ] I have forgot about channel secret. Maybe it's better to provide more minimal APIs?
+- [x] For the `WebhookResult` and `WebhookFailure`, we can refer to [how http-reverse-proxy works](https://www.stackage.org/haddock/nightly-2016-10-31/http-reverse-proxy-0.4.3.2/Network-HTTP-ReverseProxy.html#v:rawProxyTo).
+- [x] I have forgot about channel secret. Maybe it's better to provide more minimal APIs?
 
   ```hs
   type ChannelSecret = Text
