@@ -22,8 +22,9 @@ Here are some thoughts on development.
   type ChannelSecret = Text
   webhook :: ChannelSecret -> Request -> ExceptT WebhookFailure IO [Event]
   ```
-- [ ] Handle ID
+- [ ] Handle `ID`
   - Have different ID type for each data type, mainly for API type safety.
+  - Also, `IDed` is too complicated for its use.
 - [ ] Imagemap and template message type handling
 - [ ] getProfile API
 - [ ] leave API
