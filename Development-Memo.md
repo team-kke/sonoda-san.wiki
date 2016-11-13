@@ -22,12 +22,12 @@ Here are some thoughts on development.
   type ChannelSecret = Text
   webhook :: ChannelSecret -> Request -> ExceptT WebhookFailure IO [Event]
   ```
-- [ ] Handle `ID`
-  - Have different ID type for each data type, mainly for API type safety.
-  - Also, `IDed` is too complicated for its use.
+- [x] Handle `ID`
+  - ~~Have different ID type for each data type, mainly for API type safety.~~ It makes types more complex.
+  - Also, `IDed` is too complicated for its use: made `ID` just a `Text` and everything simple.
 - [ ] Imagemap and template message type handling
-- [ ] getProfile API
-- [ ] leave API
+- [x] getProfile API
+- [x] leave API: `leaveRoom` and `leaveGroup`
 
 ## Development goal
 
